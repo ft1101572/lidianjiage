@@ -1,0 +1,11 @@
+# 在这里添加钉钉机器人配置。每当有新的推送需求，只需要按相同格式在此追加即可，不用改代码！
+# 每个机器人必须配置：名称、Webhook、Secret
+# 留空行分隔不同机器人
+
+名称: 机器人1
+Webhook: https://oapi.dingtalk.com/robot/send?access_token=c476aa2d9e010a4b36a9538d5e197d0df13308bd37b7cb8a912afc02b63f1bbf
+Secret: SECa1a0a055b83fc22daff28b60a09ec74eadfbe6de59d32da21369589b4e99ec3d
+
+名称: 机器人2
+Webhook: https://oapi.dingtalk.com/robot/send?access_token=2a6a84029d5dcc0fac15154dbccdb75900dc9cab5357df8c9ceee9001f4217ac
+Secret: SEC408ad69a9ba9e70243e42151ea427129c963c73f79bb556825e93573d057cb40
